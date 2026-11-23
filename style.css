@@ -155,6 +155,194 @@ main {
     margin-bottom: 0;
 }
 
+.mig-layout {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+
+    margin-top: 400px;
+    margin-bottom: 80px;
+}
+
+.mig-box {
+    width: 50%;
+    background-color: white;
+    color: black;
+
+    padding: 60px 35px;
+
+    border-radius: 18px 0 0 18px;
+    box-sizing: border-box;
+}
+
+.mig-box h2 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    font-style: italic;
+    line-height: 1.20;
+
+    color: black;
+    -webkit-text-stroke: 2px #d4af37;
+
+    text-shadow:
+        3px 3px 0 #222,
+        6px 6px 12px rgba(0, 0, 0, 0.7);
+    margin: 0 0 30px 0;
+    text-align: center;
+}
+
+.mig-box p {
+    margin: 0 0 24px 0;
+    font-family: Arial, Helvetica, Sans-serif;
+    font-size: 20px;
+    line-height: 1.6;
+    font-weight: 400;
+    color: black;
+
+    -webkit-text-stroke: 0.2px #d4af37;
+}
+
+.mig-box p:last-child {
+    margin-bottom: 0;
+}
+
+.mig-right-box {
+    width: 50%;
+
+    background-color: #b3b3b3;
+
+    box-sizing: border-box;
+
+    border-radius: 0 18px 18px 0;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.mig-right-box h2 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    font-style: italic;
+    line-height: 1.20;
+
+    color: black;
+    -webkit-text-stroke: 2px #d4af37;
+
+    text-shadow:
+    3px 3px 0 #222,
+    6px 6px 12px rgba(0, 0, 0, 0.7);
+
+    margin: 0;
+    padding: 20px 50px;
+    text-align: center;
+    transform: translateY(+15px);
+}
+
+.mig-bild {
+    width: 100%;
+    flex: 1 1 0;
+    min-height: 0;
+
+    object-fit: cover;
+    object-position: center 50%;
+
+    display: block;
+}
+
+.tips-sektion{
+    margin-top: 180px;
+    margin-bottom: 120px;
+}
+
+.tips-rubrik {
+    font-size: 3.5rem;
+    font-weight:900;
+    font-style: italic;
+    text-align: center;
+
+    color: black;
+    -webkit-text-stroke: 2px #d4af37;
+
+    text-shadow:
+        3px 3px 0 #222,
+        6px 6px 12px rgba(0, 0, 0, 0.7);
+    
+    margin-bottom: 80px;
+}
+
+.tips-rad {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 50px;
+    margin-bottom: 20px;
+}
+
+.tips-rad.reversed {
+    flex-direction: row-reverse;
+}
+
+.tips-rad.reversed .tips-sticker {
+    transform: scaleX(-1);
+}
+
+.tips-sticker {
+    width: 260px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.tips-bubbla {
+    position: relative;
+    
+    width: 600px;
+    min-height: 150px;
+
+    background-color: white;
+    border-radius: 25px;
+
+    padding: 35px 45px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.tips-bubbla p {
+    margin: 0;
+
+    font-size:20px;
+    line-height: 1.6;
+
+    color: black;
+    -webkit-text-stroke: 0.2px #d4af37;
+}
+
+.tips-bubbla::before {
+    content: "";
+
+    position: absolute;
+    left: -25px;
+    top: 50px;
+
+    transform: translateY(-50%);
+
+    border-top: 18px solid transparent;
+    border-bottom: 18px solid transparent;
+    border-right: 25px solid white;
+}
+
+.tips-rad.reversed .tips-bubbla::before {
+    left: auto;
+    right: -25px;
+
+    border-right:none;
+    border-left: 25px solid white;
+}
 
 .startbild-box {
     position: relative;
@@ -190,6 +378,202 @@ main {
     text-shadow:
         3px 3px 0 #222,
         6px 6px 12px rgba(0, 0, 0, 0.7);
+}
+
+.gym-starttext {
+    left: 120px;
+}
+
+.gym-intro {
+    width: 85%;
+    max-width: 1000px;
+
+    margin: 100px auto;
+
+    background-color: white;
+
+    border-radius: 18px;
+    overflow: hidden;
+
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.10);
+}
+
+.gym-intro h2 {
+    margin: 0;
+
+    padding: 25px 40px;
+
+    background-color: #b3b3b3;
+
+    font-size: 3rem;
+    font-weight: 900;
+    font-style: italic;
+
+    color: black;
+    -webkit-text-stroke: 2px #d4af37;
+
+    text-shadow:
+        3px 3px 0 #222,
+        6px 6px 12px rgba(0, 0, 0, 0.7);
+}
+
+.gym-intro-text {
+    padding: 40px;
+}
+
+.gym-intro-text p {
+    margin: 0 0 24px 0;
+    font-size: 20px;
+    line-height: 1.6;
+
+    color: black;
+    -webkit-text-stroke: 0.2px #d4af37;
+}
+
+.gym.intro-text p:last-child {
+    margin-bottom: 0;
+}
+
+.muskelgrupp-titel {
+    font-size: 3.5rem;
+    font-weight: 900;
+    font-style: italic;
+
+    color: black;
+    -webkit-text-stroke: 2px #d4af37;
+
+    text-shadow:
+        3px 3px 0 #222,
+        6px 6px 12px rgba(0, 0, 0, 0.7);
+    text-align: center;
+
+    margin-top: 100px;
+    margin-bottom: 60px;
+}
+
+.muskelkort {
+    width: 85%;
+    max-width: 1000px;
+
+    margin: 0 auto 50px auto;
+
+    display: flex;
+    align-items: stretch;
+
+    border-radius: 18px;
+    overflow: hidden;
+
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.10);
+}
+
+.muskelbild {
+    width: 30%;
+    object-fit: cover;
+    display: block;
+}
+
+.muskeltext {
+    width: 70%;
+    background-color: white;
+}
+
+.muskeltext h2 {
+    margin: 0;
+
+    padding: 18px 30px;
+
+    background-color: #b3b3b3;
+
+    font-size: 2.5rem;
+    font-weight: 900;
+    font-style: italic;
+
+    color: black;
+    -webkit-text-stroke: 1.5px #d4af37;
+
+    text-shadow:
+        3px 3px 0 #222,
+        6px 6px 12px rgba(0, 0, 0, 0.7);
+}
+
+.muskeltext p {
+    margin: 0;
+
+    padding: 25px 30px;
+
+    font-size: 18px;
+    line-height: 1.5;
+
+    color: black;
+    -webkit-text-stroke: 0.2px #d4af37;
+}
+
+h4 {
+    width: 85%;
+    max-width: 1000px;
+
+    margin: 28px auto 10px auto;
+
+    font-size: 2rem;
+    font-weight: 900;
+    font-style: italic;
+
+    color: black;
+    -webkit-text-stroke: 0.8px #d4af37;
+
+    text-shadow:
+        2px 2px 0 #222,
+        4px 4px 8px rgba(0, 0, 0, 0.6);
+}
+
+ul {
+    width: 85%;
+    max-width: 1000px;
+
+    margin: 0 auto 25px auto;
+    padding: 0;
+
+    list-style: none;
+}
+
+ul li {
+    background-color: white;
+
+    margin-bottom: 12px;
+    padding: 12px 18px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+
+    font-size: 18px;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul li button {
+    float: right;
+
+    background-color: #3f3f3f;
+    color: white;
+
+    border: none;
+    border-radius:20px;
+
+    padding: 8px 16px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+ul li button:hover {
+    background-color: #d4af47;
+    color: black;
 }
 
 footer {
