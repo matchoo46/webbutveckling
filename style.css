@@ -430,7 +430,7 @@ main {
     -webkit-text-stroke: 0.2px #d4af37;
 }
 
-.gym.intro-text p:last-child {
+.gym-intro-text p:last-child {
     margin-bottom: 0;
 }
 
@@ -477,7 +477,8 @@ main {
     background-color: white;
 }
 
-.muskeltext h2 {
+.muskeltext h2,
+.muskeltext h3 {
     margin: 0;
 
     padding: 18px 30px;
@@ -574,6 +575,197 @@ ul li button {
 ul li button:hover {
     background-color: #d4af47;
     color: black;
+}
+
+
+
+
+.kost-starttext {
+    left: 80px;
+}
+
+.kostlista li {
+    display: block;
+    padding: 25px 30px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.kostlista h4 {
+    width: auto;
+    margin: 0 0 15px 0;
+    font-size: 1.8rem;
+}
+
+.kostlista p {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.5;
+
+    color: black;
+    -webkit-text-stroke: 0.2px #d4af37;
+}
+
+.kostknappar {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+
+    margin: 50px auto;
+}
+
+.kostknapp {
+    display: block;
+
+    background-color: #3f3f3f;
+    color: white;
+
+    font-size: 24px;
+    font-weight: bold;
+    font-family: inherit;
+
+    text-decoration: none;
+    text-align: center;
+
+    padding: 20px 50px;
+
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.kostknapp:hover {
+    background-color: #d4af37;
+    color: black;
+}
+
+.tillbaka-knapp {
+    display: inline-block;
+
+    margin: 25px 0;
+    padding: 10px 20px;
+
+    background-color: #3f3f3f;
+    color: white;
+
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+
+    transition: 0.2s ease;
+}
+
+.tillbaka-knapp:hover {
+    background-color: #d4af37;
+    color: black;
+}
+
+.kategori-knappar {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    margin: 50px auto;
+}
+
+.kategori-knappar button {
+    background-color: #3f3f3f;
+    color: white;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    padding: 15px 20px;
+
+    border: 2px solid #d4af37;
+    border-radius: 12px;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.kategori-knappar button:hover {
+    background-color: #d4af37;
+    color: black;
+}
+
+.naringssida h3 {
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto 20px auto;
+
+    font-size: 2rem;
+    font-weight: 900;
+    font-style: italic;
+
+    color: black;
+    -webkit-text-stroke: 0.8px #d4af37;
+
+    text-shadow:
+        2px 2px 0 #222,
+        4px 4px 8px rgba(0, 0, 0, 0.6);
+}
+
+.nutrition-table {
+    width: 85%;
+    max-width: 1000px;
+
+    margin: 0 auto 50px auto;
+    
+    border-collapse: collapse;
+    background-color: white;
+    
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+    
+    font-size: 18px;
+}
+
+.nutrition-table th {
+    background-color: #3f3f3f;
+    color: white;
+
+    padding: 18px 15px;
+    text-align: left;
+}
+
+.nutrition-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.nutrition-table tbody tr:nth-child(even) {
+    background-color: #eeeeee;
+}
+
+.nutrition-table tbody tr:hover {
+    background-color: #f1e4b5;
+}
+
+.nutrition-table th[onclick] {
+    cursor: pointer;
+}
+
+.nutrition-table th[onclick]:hover {
+    background-color: #d4af37;
+    color: black;
+}
+
+.nutrition-table th[onclick]::after {
+    content: "↕";
+    margin-left: 8px;
+    font-size: 16px;
 }
 
 footer {
