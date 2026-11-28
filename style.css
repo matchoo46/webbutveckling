@@ -779,3 +779,343 @@ footer {
     color: white;
     text-align: center;
 }
+
+@media (max-width: 768px) {
+
+    main {
+        padding: 0 15px 20px 15px;
+    }
+
+    .top-header {
+        justify-content: space-between;
+        padding: 5px 10px;
+    }
+
+    .site-title {
+        width: 40px;
+        margin-left: 0;
+    }
+
+    .top-header nav {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        gap: 5px;
+    }
+
+    .top-header nav a {
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+
+    .startbild-box {
+        height: 120px;
+    }
+
+    .startbild {
+        object-position: center;
+    }
+
+    .starttext {
+        font-size: 1rem;
+        left: 10px;
+        top: 40%;
+        max-width: 60%;
+
+        -webkit-text-stroke: 0.8px #d4af37;
+    }
+
+    .gym-starttext,
+    .kost-starttext {
+        left: 15px;
+    }
+
+    .intro-layout {
+        flex-direction: column;
+        margin-top: 30px;
+        margin-bottom: 40px;
+    }
+
+    .intro-left-box {
+        width: 100%;
+        transform: none;
+        border-radius: 18px 18px 0 0;
+    }
+
+    .intro-left-box h2 {
+        font-size: 1.8rem;
+        padding: 15px;
+        -webkit-text-stroke: 1px #d4af37;
+    }
+
+    .intro-bild {
+        width: 100%;
+        height: 180px;
+        flex: none;
+        transform: none;
+    }
+
+    .intro-box {
+        width: 100%;
+        transform: none;
+        padding: 15px;
+        border-radius: 0 0 18px 18px;
+    }
+
+    .intro-box p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .mig-layout {
+        flex-direction: column-reverse;
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+
+    .mig-right-box {
+        width: 100%;
+        border-radius: 18px 18px 0 0;
+    }
+
+    .mig-right-box h2 {
+        font-size: 1.8rem;
+        padding: 15px;
+        transform: none;
+        -webkit-text-stroke: 1px #d4af37;
+    }
+
+    .mig-bild {
+        width: 100%;
+        height: 180px;
+        flex: none;
+    }
+
+    .mig-box {
+        width: 100%;
+        padding: 15px;
+        border-radius: 0 0 18px 18px;
+    }
+
+    .mig-box p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .tips-sektion {
+        margin-top: 50px;
+        margin-bottom: 40px;
+    }
+
+    .tips-rubrik {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+        -webkit-text-stroke: 1px #d4af37;
+    }
+
+    .tips-rad {
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+
+    .tips-sticker {
+        width: 75px;
+    }
+
+    .tips-bubbla {
+        width: auto;
+        flex: 1;
+        min-width: 0;
+        min-height: 0;
+        padding: 15px;
+        border-radius: 15px;
+    }
+
+    .tips-bubbla p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .tips-bubbla::before {
+        left: -10px;
+        border-top: 10px solid transparent;
+        border-bottom: 10px solid transparent;
+        border-right: 10px solid white;
+    }
+
+    .tips-rad.reversed .tips-bubbla::before {
+        left: auto;
+        right: -10px;
+        border-right: none;
+        border-left: 10px solid white;
+    }
+
+    .gym-intro {
+        width: 100%;
+        margin: 30px auto;
+    }
+
+    .gym-intro h2 {
+        font-size: 1.8rem;
+        padding: 15px;
+        -webkit-text-stroke: 1px #d4af37;
+    }
+
+    .gym-intro-text {
+        padding: 15px;
+    }
+
+    .gym-intro-text p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .muskelgrupp-titel {
+        font-size: 1.8rem;
+        margin-top: 40px;
+        margin-bottom: 30px;
+
+        -webkit-text-stroke: 1px #d4af37;
+    }
+
+    .muskelkort {
+        width: 100%;
+        flex-direction: column;
+        margin-bottom: 25px;
+    }
+
+    .muskelbild {
+        width: 100%;
+        height: 180px;
+    }
+
+    .muskeltext {
+        width: 100%;
+    }
+
+    .muskeltext h2,
+    .muskeltext h3 {
+        font-size: 1.6rem;
+        padding: 15px;
+        -webkit-text-stroke: 1px #d4af37;
+    }
+
+    .muskeltext p {
+        font-size: 15px;
+        padding: 15px;
+    }
+
+    h4 {
+        width: 100%;
+        font-size: 1.4rem;
+    }
+
+    ul {
+        width: 100%;
+    }
+
+    ul li {
+        font-size: 14px;
+        padding: 12px;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    ul li button {
+        font-size: 13px;
+        padding: 8px 12px;
+        align-self: flex-end;
+    }
+
+    ul li:has(button) {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    ul li div {
+        width: 100%;
+    }
+
+    iframe {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        border: none;
+    }
+
+    .kostlista {
+        margin-bottom: 40px;
+    }
+
+    .kostlista li {
+        padding: 15px;
+    }
+
+    .kostlista h4 {
+        font-size: 1.4rem;
+    }
+
+    .kostlista p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .kostknappar {
+        flex-direction: column;
+        gap: 15px;
+        margin: 30px auto;
+    }
+
+    .kostknapp {
+        font-size: 18px;
+        padding: 15px 20px;
+    }
+
+    .tillbaka-knapp {
+        font-size: 14px;
+        margin: 15px 0;
+        padding: 10px 15px;
+    }
+
+    .kategori-knappar {
+        gap: 8px;
+        margin: 30px auto;
+    }
+
+    .kategori-knappar button {
+        font-size: 13px;
+        padding: 10px 12px;
+    }
+
+    .naringssida h3 {
+        width: 100%;
+        font-size: 1.4rem;
+        margin: 25px auto 15px auto;
+    }
+
+    .nutrition-table {
+        width: 100%;
+        font-size: 12px;
+
+        display: block;
+        overflow-x: auto;
+
+        margin-bottom: 30px;
+    }
+
+
+    .nutrition-table th,
+    .nutrition-table td {
+        padding: 8px 6px;
+    }
+
+    .nutrition-table th[onclick]::after {
+        font-size: 11px;
+        margin-left: 3px;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+}
